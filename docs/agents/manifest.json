@@ -8984,7 +8984,9 @@
         "parentModel",
         "ancestorModel",
         "hasChanged",
-        "previous"
+        "previous",
+        "ApiDocResponse",
+        "modelGraph"
       ],
       "links": [
         {
@@ -9006,6 +9008,14 @@
         {
           "path": "/docs/sdk/manuals/queries",
           "description": "Queries"
+        },
+        {
+          "path": "/docs/sdk/web/api-discovery",
+          "description": "Generated API documentation"
+        },
+        {
+          "path": "/docs/sdk/entities/graph-events",
+          "description": "Handlers of every graph change"
         }
       ]
     },
@@ -9023,7 +9033,9 @@
         "Fluxzero.queryAndWait",
         "Fluxzero.query",
         "Fluxzero.search",
-        "Fluxzero.loadModel"
+        "Fluxzero.loadModel",
+        "LocalHandler",
+        "@LocalHandler"
       ],
       "links": [
         {
