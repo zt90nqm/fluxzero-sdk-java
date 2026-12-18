@@ -9486,6 +9486,10 @@
         {
           "path": "/docs/sdk/sagas/members-and-lifecycle",
           "description": "@Member inside a stateful handler"
+        },
+        {
+          "path": "/docs/sdk/guides/receive-webhooks",
+          "description": "Receive webhooks"
         }
       ]
     },
@@ -10484,7 +10488,7 @@
     {
       "path": "/docs/sdk/guides/receive-webhooks",
       "title": "Receive webhooks",
-      "summary": "Guide for a webhook: an open endpoint that checks a signature over the raw body, a command sent as the system user, a delivery that comes twice, and the tests.",
+      "summary": "Guide for a webhook: an open endpoint that checks a signature over the raw body and publishes an event, a stateful process that knows both identifiers, a delivery that comes twice, and the tests.",
       "source": "articles/sdk/guides/receive-webhooks.md",
       "symbols": [
         "webhook",
@@ -10493,7 +10497,9 @@
         "@HeaderParam",
         "UnauthenticatedException",
         "Message.addUser",
-        "whenWebRequestByUser"
+        "whenWebRequestByUser",
+        "@Stateful",
+        "Fluxzero.publishEvent"
       ],
       "links": [
         {
@@ -10511,6 +10517,10 @@
         {
           "path": "/docs/sdk/manuals/configuration",
           "description": "Read configuration values"
+        },
+        {
+          "path": "/docs/sdk/manuals/stateful",
+          "description": "@Stateful"
         }
       ]
     },
